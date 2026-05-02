@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixiJS 贪吃蛇游戏</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #1a1a2e;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Arial', sans-serif;
+            color: white;
+        }
+        h1 {
+            margin-bottom: 20px;
+            color: #00f5d4;
+        }
+        #game-container {
+            border: 3px solid #00f5d4;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 245, 212, 0.3);
+        }
+        .info {
+            margin-top: 20px;
+            display: flex;
+            gap: 40px;
+            font-size: 20px;
+        }
+        .tips {
+            margin-top: 15px;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🐍 皮西JS贪吃蛇</h1>
+    <div id="game-container"></div>
+    <div class="info">
+        <div>得分: <span id="score">0</span></div>
+        <div>最高记录: <span id="high-score">0</span></div>
+    </div>
+    <div class="tips">
+        方向键/WASD控制移动 | 空格键暂停/继续 | R键重新开始
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/pixi.js@8.15.0/dist/pixi.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "pixijs-snake-game",
+  "version": "1.0.0",
+  "description": "基于PixiJS(皮西JS)开发的贪吃蛇小游戏",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "mkdir -p dist && cp index.html game.js dist/"
+  },
+  "keywords": [
+    "pixi.js",
+    "snake",
+    "game"
+  ],
+  "author": "",
+  "license": "MIT"
+}
